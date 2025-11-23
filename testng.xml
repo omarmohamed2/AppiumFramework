@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<listeners>
+<listener class-name="omar.testUtils.Listeners"/>
+</listeners>
+
+    <test thread-count="5" name="End to end Framework Test">
+        <classes>
+           <class name="omar.AppiumFramework.eCommerce_TC_4_Hybrid"/>
+        </classes>
+    </test>  
+    
+    <test thread-count="5" name="Error Validations Test">
+        <classes>
+          <class name="omar.AppiumFramework.eCommerce_TC_2"/>
+        </classes>
+    </test>
+      
+</suite>
